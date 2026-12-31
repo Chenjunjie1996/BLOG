@@ -159,21 +159,14 @@ $$
 
 CellGemma 的核心目标是预测：
 
-$$
-\hat{\Delta}_{c,d}
-=
-f_{\theta}(x_c, d, \mu_d)
-$$
+$$\hat{\Delta}_{c,d}=f_{\theta}(x_c,d,\mu_d)$$
 
 最终通过：
 
-$$
-\hat{y}_{c,d}
-=
-\mu_d + \hat{\Delta}_{c,d}
-$$
+$$\hat{y}_{c,d}=\mu_d+\hat{\Delta}_{c,d}$$
 
 重建扰动后的表达状态。
+
 
 ### 4.3 为什么残差预测更有价值？
 
